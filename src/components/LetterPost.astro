@@ -1,0 +1,18 @@
+---
+import ContentBlocks from './ContentBlocks.astro';
+import { type Lang } from '../i18n/ui';
+import { localizedPath } from '../i18n/utils';
+interface Props { lang: Lang; post: any; }
+const { lang, post } = Astro.props;
+const back: Record<Lang, string> = { en: '← Spiritual Life', fr: '← Vie Spirituelle', ar: 'الحياة الروحية ←' };
+const blocks = post.body[lang]?.length ? post.body[lang] : (post.body.en?.length ? post.body.en : post.body.fr || []);
+const title = post.title[lang] || post.title.en || post.title.fr;
+---
+<section class="section">
+  <div class="container prose">
+    <a class="back-link" href={localizedPath(lang, 'spiritual-life')}>{back[lang]}</a>
+    <h2>{title}</h2>
+    <p class="post-meta">{post.date}</p>
+    <ContentBlocks blocks={blocks} idPrefix={post.slug} />
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+// Image grid; each image opens a CSS-only lightbox (checkbox hack — no
+// hash navigation, so scroll position is preserved on open/close).
+interface Props {
+  images: string[];
+  alt: string;
+  idPrefix?: string;
+}
+const { images, alt, idPrefix = 'g' } = Astro.props;
+---
+
+{images.length > 0 && (
+  <div class="gallery">
+    {images.map((src, i) => {
+      const lbId = `${idPrefix}-lb-${i}`;
+      return (
+        <figure>
+          <input type="checkbox" id={lbId} class="lb-toggle" />
+          <label for={lbId} class="lb-open">
+            <img src={`/images/${src}`} alt={`${alt} ${i + 1}`} loading="lazy" decoding="async" />
+          </label>
+          <div class="lightbox">
+            <label for={lbId} class="lb-back" aria-label="Close"></label>
+            <label for={lbId} class="lb-close" aria-label="Close">×</label>
+            <img src={`/images/${src}`} alt={`${alt} ${i + 1}`} />
+          </div>
+        </figure>
+      );
+    })}
+  </div>
+)}

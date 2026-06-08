@@ -1,0 +1,902 @@
+{
+  "community": {
+    "ar": [
+      {
+        "type": "image",
+        "file": "home1.jpg",
+        "caption": "تأسست في كانون الثاني 1995 تحت رعاية النيابة الرسولية للاتين في سوريا . وهي جماعة أخوية لمساعدة الأشخاص ذوي الإعاقة العقلية,وإيمانا\" بهم وبدورهم في المجتمع ,وأن لديهم مايقدمونه له . على سفح جبل قاسيون , في قلب مدينة دمشق"
+      },
+      {
+        "type": "image",
+        "file": "home2.jpg",
+        "caption": "في ملتقى الديانات"
+      },
+      {
+        "type": "image",
+        "file": "home3.jpg",
+        "caption": "تشهد زخرفات المنزل على تقاليد مسكونية"
+      },
+      {
+        "type": "image",
+        "file": "home4.jpg",
+        "caption": "لقاءات الجماعة لقاءات فرح ومشاركة وصلاة"
+      },
+      {
+        "type": "text",
+        "text": "تتكون السفينة اليوم من ثلاثة أقسام : 1-البيت: يستقبل بشكل دائم الأشخاص المتروكين في المستشفيات النفسية والأشخاص الذين ليس لهم أهل أو نبذهم المجتمع. 2-الورش:ورشة توعية ونمو - ورشةإنتاجية لصناعة الورق - ورشةإنتاجية لتعليب صابون الغار 3-قسم دعم ومساندة العائلات التي بين أعضائها شخص معاق محاولة تجاوز الصعوبات معها. 4-يوجد فريق طبي تربوي لتلبية الإحتياجات وإكتشاف الحلول اللازمة والتنسيق مع بقية المؤسسات."
+      }
+    ],
+    "fr": [
+      {
+        "type": "image",
+        "file": "home1.jpg",
+        "caption": "Fondée en Janvier 1995, sous le patronage du Vicariat Latin de Syrie. Cest une communauté fraternelle qui aide les personnes avec un handicap mental, qui ont été rejetées par la société, à développer leurs capacités et leur donner une place dans la société. Au coeur de la vieille ville, sous le Mont Quassioun"
+      },
+      {
+        "type": "image",
+        "file": "home2.jpg",
+        "caption": "Au carrefour des religions.."
+      },
+      {
+        "type": "image",
+        "file": "home3.jpg",
+        "caption": "Dans une maison traditionnelle dans la vieille ville de Damas"
+      },
+      {
+        "type": "image",
+        "file": "home4.jpg",
+        "caption": "Léglise - Réunion de la Communauté (les réunions de la communauté sont des moments de joie, partage et prière)"
+      },
+      {
+        "type": "text",
+        "text": "Al-Safina se compose de trois secteurs: 1- Le Foyer : Accueille des personnes ayant un handicap mental, et rejetées par la société, qui y résident jour et nuit. 2- Les Ateliers : Atelier déveil – Ateliers productifs : recyclage de papier – fabrication de boîtes de savon. 3- Soutien aux familles : accueille les familles ayant des personnes avec un handicap mental afin de les conseiller, les orienter et les aider à mieux vivre. 4- Un suivi médical pour les personnes résidant au foyer."
+      }
+    ],
+    "en": [
+      {
+        "type": "image",
+        "file": "home1.jpg",
+        "caption": "Was founded in 1995 under the patronage of the Latin Apostolic Diocese in Syria. Al-Safina is a brotherly community helping people with mental handicap by believing in them and their ability to have a productive role in society. In the heart of old Damascus, under mount Kassioun"
+      },
+      {
+        "type": "image",
+        "file": "home2.jpg",
+        "caption": "Where all religions meet"
+      },
+      {
+        "type": "image",
+        "file": "home3.jpg",
+        "caption": "In a house embellished with designs reflecting the values of all religions"
+      },
+      {
+        "type": "image",
+        "file": "home4.jpg",
+        "caption": "The church – Community reunion (community reunions are full of joy, sharing and prayer)"
+      },
+      {
+        "type": "text",
+        "text": "Al-Safina consists today of three sections: 1-The House (Foyer) : welcomes on a permanent basis persons left at psychiatric hospitals or persons who have no parent and are rejected by society. 2- The Workshops : * Awakening workshop * Productive workshops : Recycling paper - making soap boxes (packaging soaps). 3- Family Support Section : helps families having a handicapped child to overcome their difficulties. 4- Medical team : to follow up all cases."
+      }
+    ]
+  },
+  "foyer": {
+    "ar": [
+      {
+        "type": "image",
+        "file": "home2-1.jpg",
+        "caption": "البيت هو حياة أسرة , يعيش فيه أشخاص لديهم إعاقة عقلية رفضهم المجتمع, يعيشون مع شبان وشابات يشاركونهم حياتهم اليومية في جميع مراحلها."
+      },
+      {
+        "type": "image",
+        "file": "home2-2.jpg",
+        "caption": "وجبة الطعام هي الوقت الذي يقترن فيه فرح الأكل والشرب بفرح اللقاء"
+      },
+      {
+        "type": "image",
+        "file": "home2-3.jpg",
+        "caption": "الحياة المعيشية داخل البيت تتضمن القيام بالأعمال اليومية"
+      },
+      {
+        "type": "image",
+        "file": "home2-4.jpg",
+        "caption": "اللعب وقطف الثمار"
+      },
+      {
+        "type": "image",
+        "file": "home2-5.jpg",
+        "caption": "المشاركة بتحضير الطعام"
+      },
+      {
+        "type": "image",
+        "file": "home2-6.jpg",
+        "caption": "الإحتفال بالأعياد والمناسبات الخاصة لنشعر بأننا نعيش ضمن عائلة واحدة مع أصدقاء ومتطوعيين فنشكل طابعاً اجتماعياً معينا"
+      },
+      {
+        "type": "text",
+        "text": "البيت له نمط حياة بسيط يعطي الأولوية للعلاقات والمشاركة .هو الصلة الروحية التي تربط بين الأشخاص , يعبر عن نفسه بالصلاة والنظر إلى العالم وإلى جماله. هذه الحياة البسيطة ليست حياة سهلة , فإذا كانت هنالك لحظات فرح , فهنالك أيضا الأحزان والصعوبات والتوترات. لكن هذه الحياة البسيطة هي مكان نضج و نمو للجميع ."
+      }
+    ],
+    "fr": [
+      {
+        "type": "image",
+        "file": "foyer1.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "foyer2.jpg",
+        "caption": "Des personnes ayant un handicap mental, qui n’ont plus de famille pour les soutenir vivent une vie commune avec des jeunes assistants : une vraie vie de famille.﻿ La communauté en juillet 2010"
+      },
+      {
+        "type": "image",
+        "file": "foyer3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "foyer11.jpg",
+        "caption": "Ces personnes vivent au foyer avec quatre assistants. Rihab est la responsable du foyer Rihab"
+      },
+      {
+        "type": "image",
+        "file": "foyer4.jpg",
+        "caption": "Nous n’oublions pas ceux et celles qui nous ont quitté pour retourner vers notre Père qui est aux cieux : Rouba Khoury en 2007 Rosette en 2007 Et Sano al-Assali le frère de Youssef en 2009 Les repas, sont des moments de joies"
+      },
+      {
+        "type": "image",
+        "file": "foyer5.jpg",
+        "caption": "On fait la vaisselle ensemble"
+      },
+      {
+        "type": "image",
+        "file": "foyer6.jpg",
+        "caption": "Cest aussi partager la vie quotidienne"
+      },
+      {
+        "type": "image",
+        "file": "foyer7.jpg",
+        "caption": "La cueillette des oranges"
+      },
+      {
+        "type": "image",
+        "file": "foyer8.jpg",
+        "caption": "Et la baignade dans le bassin"
+      },
+      {
+        "type": "image",
+        "file": "foyer9.jpg",
+        "caption": "Célébrer les fêtes et les anniversaires avec les amis et les volontaires"
+      },
+      {
+        "type": "image",
+        "file": "foyer10.jpg",
+        "caption": "Préparer les repas ensemble......."
+      },
+      {
+        "type": "text",
+        "text": "Ils ont un style de vie simple qui donne le primat aux relations… Le partage est le lien spirituel entre les personnes. Cette vie simple nest pas une vie facile; il y a des moments de joie, de peines, de difficultés et de tension, mais la vie communautaire est fondée sur la confiance et de pardon."
+      }
+    ],
+    "en": [
+      {
+        "type": "image",
+        "file": "home2-1.jpg",
+        "caption": "Its a family life, where people with mental disabilities, rejected by society ,share everyday life with young assistants.."
+      },
+      {
+        "type": "image",
+        "file": "home2-2.jpg",
+        "caption": "Lunchtime, where eating and drinking are so joyful"
+      },
+      {
+        "type": "image",
+        "file": "home2-3.jpg",
+        "caption": "Its also sharing everyday chores"
+      },
+      {
+        "type": "image",
+        "file": "home2-4.jpg",
+        "caption": "Playing and picking fruit"
+      },
+      {
+        "type": "image",
+        "file": "home2-5.jpg",
+        "caption": "Preparing meals together"
+      },
+      {
+        "type": "image",
+        "file": "home2-6.jpg",
+        "caption": "Celebrating events and birthdays together with friends and volunteers"
+      },
+      {
+        "type": "text",
+        "text": "Life in the house is simple and gives priority to relationships and sharing and is based on spiritual connection amongst people. This simple life is not an easy one, it has its own share of joy, sorrow, difficulties and tensions."
+      }
+    ]
+  },
+  "workshops": {
+    "ar": [
+      {
+        "type": "text",
+        "text": "تأسس المشغل عام 1995 ميلادي , يضم مشغل السفينة (المينا) اليوم 25 شخص من ذوي الاعاقة العقلية الذين يعيشون مع عائلاتهم ويأتون كل يوم من أحياء مدينة دمشق لكي يعملوا ويعيشوا أيضا مع بعضهم البعض , مشاركين بتمارين تربوية ( رياضة , نفسي حركي , ايقاع , ---- الخ ) مما يسمح لهم بالنمو والاندماج بالحياة الاجتماعية ويعطي معنى لحياتهم ."
+      },
+      {
+        "type": "image",
+        "file": "workshop.jpg",
+        "caption": "فريق شباب المشغل"
+      },
+      {
+        "type": "text",
+        "text": "خلال الخمس سنوات الأخيرة طورت السفينة النشاطات الخلاقة مع الأشخاص ذوي الاحتياجات الخاصة . الخطوة الأولى كان العمل على البطاقات الملونة فقط ومن ثم تعلمنا اعادة تصنيع الورق , حاليا أصبح المشغل يتضمن عدة أقسام القسم الأول للتنمية الفكرية الذي يهتم بالأشخاص الأقل مهارة , لديهم ألعاب تعليمية , ويشكلون لوحات عن طريق مزج الألوان يتعلمون أيضا تقشير الخضار ... الخ . أما الورشة الثانية فهي لاعادة تصنيع الورق تصنع من الورق القديم ورقا جديدا وفاخرا حتى , من هذا الورق نقوم يتصنيع أشياء مختلفة لاسيما علب الصابون التي يوضع فيها صابون الغار . في النهاية , لدينا مشغل تستخدم فيه اوراق النباتات وأوراق الورود والرمل الملون الناعم لصناعة بطاقات ولوحات جميلة"
+      },
+      {
+        "type": "image",
+        "file": "workshop1.jpg",
+        "caption": "مشغل التنمية الفكرية"
+      },
+      {
+        "type": "image",
+        "file": "workshop2.jpg",
+        "caption": "مشغل البطاقات"
+      },
+      {
+        "type": "image",
+        "file": "workshop3.jpg",
+        "caption": "ندى تضع الصابون في العلب"
+      }
+    ],
+    "fr": [
+      {
+        "type": "text",
+        "text": "Créé en 1995, l’atelier d’Alsafina (al-Mina) rassemble aujourd’hui 25 jeunes handicapés mentaux qui vivent dans leur famille et viennent tous les jours, de tous les quartiers de Damas, pour travailler mais aussi pour vivre ensemble, participer à des exercices éducatifs (sport, psychomotricité, rythme, etc.) ce qui leur permet de grandir de s’intégrer à la vie sociale et de trouver un goût à la vie."
+      },
+      {
+        "type": "image",
+        "file": "workshop.jpg",
+        "caption": "Le groupe des jeunes de l’atelier"
+      },
+      {
+        "type": "text",
+        "text": "Durant ces cinq dernières années, Alsafina a développé des activités créatrices avec les personnes ayant un handicap mental. : Faire des cartes en couleurs fut le premier pas, puis on a appris à recycler le papier. L’atelier comprend plusieurs sections :"
+      },
+      {
+        "type": "text",
+        "text": "- celle de l’éveil pour les nouveaux ou les moins habiles, ils ont des jeux éducatifs, font du dessin, mélangent les couleurs, apprennent à éplucher des légumes etc."
+      },
+      {
+        "type": "text",
+        "text": "- Il y a l’atelier du recyclage du papier, à partir de vieux papiers, ils en font du nouveau et c’est même un papier de luxe"
+      },
+      {
+        "type": "text",
+        "text": "- D’autres, avec ce papier, confectionnent divers objets mais surtout des boites et ils y mettent du savon."
+      },
+      {
+        "type": "text",
+        "text": "- Enfin, l’atelier des images, avec des feuilles de plante ou des pétales de fleurs et du sable ils font de jolies cartes."
+      },
+      {
+        "type": "image",
+        "file": "workshop1.jpg",
+        "caption": "L’atelier d’éveil"
+      },
+      {
+        "type": "image",
+        "file": "workshop2.jpg",
+        "caption": "L’atelier des cartes"
+      },
+      {
+        "type": "image",
+        "file": "workshop3.jpg",
+        "caption": "Nada met le savon dans les boites"
+      }
+    ],
+    "en": [
+      {
+        "type": "text",
+        "text": "AL-MINA (Al-Safina’s workshop) has been created in 1995 and is presently taking care of 25 young mentally handicapped persons who live in their families and come daily, from various parts of Damascus, to work together, live together and share educational activities such as sport, psycho mobility, rhythm, etc… This is allowing them to grow, to be integrated in social life and to find a different taste of life."
+      },
+      {
+        "type": "image",
+        "file": "workshop.jpg",
+        "caption": "The workshop group"
+      },
+      {
+        "type": "text",
+        "text": "During the last five years, Al-Safina has developed creative activities with persons with mental handicap. We started with colored cards then we learned how to produce recycled paper. The Workshop has several sections:"
+      },
+      {
+        "type": "text",
+        "text": "The awakening workshop for the new ones or the less gifted persons; they have educational toys, they make drawings, mix colors, learn how to peel vegetables, etc…"
+      },
+      {
+        "type": "text",
+        "text": "the paper section where old newspapers/magazines are recycled to produce new paper of a very special quality. This new paper is used for several purposes, mainly for packing Aleppo soap."
+      },
+      {
+        "type": "text",
+        "text": "the image section is where dried leaves, flowers or sand are used to make beautiful framed paintings and cards."
+      },
+      {
+        "type": "image",
+        "file": "workshop1.jpg",
+        "caption": "The awakening workshop"
+      },
+      {
+        "type": "image",
+        "file": "workshop2.jpg",
+        "caption": "The cards section"
+      },
+      {
+        "type": "image",
+        "file": "workshop3.jpg",
+        "caption": "Nada is placing soaps in their boxes"
+      }
+    ]
+  },
+  "awakening-workshop": {
+    "ar": [
+      {
+        "type": "text",
+        "text": "تستقبل أشخاص لديهم اعاقة شديدة غير مستقليين ذاتيا تهدف الى:"
+      },
+      {
+        "type": "text",
+        "text": "عيش الفرح مع الأشخاص من خلال العلاقة والتواصل المتأصلتين بالمحبة والقبول"
+      },
+      {
+        "type": "image",
+        "file": "Awakening1.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "العمل على الاستقلالية الذاتية والاهتمام بالمظهر الخارجي حتى يكونوا أشخاص مقبوليين بالمجتمع"
+      },
+      {
+        "type": "image",
+        "file": "Awakening2.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "الاحتكاك بالمجتمع لأنه هو انسان يتمتع بقيمة فريدة ومقدسة ويملك كرامة وحقوق"
+      },
+      {
+        "type": "image",
+        "file": "Awakening3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "اكتشاف المواهب والامكانيات والعمل على تطويرها لان لكل شخص مهما كانت محدوديته له موهبة يتمتع بها"
+      },
+      {
+        "type": "image",
+        "file": "Awakening4.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "وهم مدعويين لتحقيق هذه الأهداف من خلال بناء علاقات متبادلة مع بعضهم ومع المساعدين"
+      },
+      {
+        "type": "image",
+        "file": "Awakening5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "ويعتبر الرسم والتلوين: وسيلتين مفضلتين للتفجير عن مواهبهم المخبأة ويساعدهم على التعبير عن عالمهم الخاص الذي يعيشون فيه فيكتشفون عالما جديدا"
+      },
+      {
+        "type": "text",
+        "text": "وتستخدم هذه الرسومات المتميزة بألوانها الجميلة بعمل لوحات وبطاقات للأعياد والمناسبات واشارات للكتب"
+      }
+    ],
+    "fr": [
+      {
+        "type": "text",
+        "text": "Accueille les personnes ayant un handicap profond , et dépendantes dans le but de"
+      },
+      {
+        "type": "text",
+        "text": "Vivre avec eux des moments de joie fondés sur les relations, lamour et lacceptation de la différence"
+      },
+      {
+        "type": "image",
+        "file": "Awakening1.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Aider chacun à développer ses capacités afin dêtre mieux accepté dans la société"
+      },
+      {
+        "type": "image",
+        "file": "Awakening2.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Prendre conscience de leur valeur unique, leur dignité et leurs droits"
+      },
+      {
+        "type": "image",
+        "file": "Awakening3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Offrir un cadre dans lequel puisse sépanouir des relations mutuelles entre personnes avec ou sans handicap fondent la vie dans les ateliers"
+      },
+      {
+        "type": "image",
+        "file": "Awakening4.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Ils sont invités à atteindre ce but en bâtissant des relations de réciprocité entre eux et avec les assistants."
+      },
+      {
+        "type": "image",
+        "file": "Awakening5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Le dessin et la couleur sont des moyens privilégiés pour éveiller les talents cachés en eux, les aider à exprimer le monde intérieur dans lequel ils vivent, et développer chez eux un langage nouveau."
+      },
+      {
+        "type": "text",
+        "text": "Ces dessins uniques sont utilisés pour faire des tableaux et des cartes pour les occasions spéciales."
+      }
+    ],
+    "en": [
+      {
+        "type": "text",
+        "text": "Welcomes persons with severe handicap who are dependent on others."
+      },
+      {
+        "type": "text",
+        "text": "The awakening workshop goals include :"
+      },
+      {
+        "type": "text",
+        "text": "Living joyfully through relationships and communications based on love and acceptance"
+      },
+      {
+        "type": "image",
+        "file": "Awakening1.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Developing independence and personal care skills in order to be accepted by society"
+      },
+      {
+        "type": "image",
+        "file": "Awakening2.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Practicing skills in order to integrate with society as human beings having special and sacred values,"
+      },
+      {
+        "type": "image",
+        "file": "Awakening3.jpg",
+        "caption": "dignity and equal rights"
+      },
+      {
+        "type": "text",
+        "text": "Discovering potentials and talents and working on developing them,"
+      },
+      {
+        "type": "image",
+        "file": "Awakening4.jpg",
+        "caption": "because every person, no matter how limited, has special gifts"
+      },
+      {
+        "type": "text",
+        "text": "They are invited to achieve these goals through building mutualrelationships with each other and with the assistants."
+      },
+      {
+        "type": "image",
+        "file": "Awakening5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "text": "Drawing and coloring are considered some of the best ways to reveal hidden talents and help them express the inner world they live in, developing a new way of communication."
+      },
+      {
+        "type": "text",
+        "text": "These special and unique drawings are framed or printed as cards for special occasions and bookmarks."
+      }
+    ]
+  },
+  "paper-recycling": {
+    "ar": [
+      {
+        "type": "text",
+        "text": "تستقبل أشخاص لديهم اعاقة بسيطة يتمتعون ببعض المهارات اليدوية والاستقلالية الذاتية."
+      },
+      {
+        "type": "text",
+        "text": "ان اختراع الورق في ورشتنا يتلخص بتقطيع الورق التالف مضـاف اليه ألياف النبـاتات والأزهـار والألـوان الطــبيعية مما يعطي الورق متانة وروعة بالجمال ورويدا رويدا وصلنا الى تطوير صناعة الورق وصار يعد وساما ومفخرة تستحق الاشادة والاعجاب به وقد وصلنا إلى استخدام القطن والصوف بتصنيع الــورق ممـا ســاهم بإبراز إمـكانيات وقدرات الأشخــاص"
+      },
+      {
+        "type": "image",
+        "file": "22.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "33.jpg",
+        "caption": ""
+      }
+    ],
+    "fr": [
+      {
+        "type": "text",
+        "text": "Accueille des personnes ayant une certaine habilité manuelle et une certaine autonomie."
+      },
+      {
+        "type": "text",
+        "text": "Le processus de recyclage du papier consiste à découper les papiers usés, ajouter des fibres de plantes, des fleurs, et des couleurs naturelles pour donner au papier flexibilité et beauté; puis les éléments sont mixés,le mélange tamisé, pressé et séché."
+      },
+      {
+        "type": "text",
+        "text": "La qualité du papier est perfectionnée par de multiples expériences et nous sommes très fiers du produit final, effectué entièrement par ces personnes."
+      },
+      {
+        "type": "image",
+        "file": "22.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "33.jpg",
+        "caption": ""
+      }
+    ],
+    "en": [
+      {
+        "type": "text",
+        "text": "Welcomes persons with minor mental handicap, having a certain degree of Independence and manual ability."
+      },
+      {
+        "type": "text",
+        "text": "The process of recycling paper in our workshop consists of cutting up old, used paper, adding plant fibers, flowers and natural colors to give the paper strength, flexibility and beauty, mixing, sieving, pressing and drying."
+      },
+      {
+        "type": "text",
+        "text": "We improved the quality of the paper through experience and now we are very proud of ourfinal product which is made entirely by our special persons."
+      },
+      {
+        "type": "text",
+        "text": "Catalogue internet page 1"
+      },
+      {
+        "type": "image",
+        "file": "22.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "33.jpg",
+        "caption": ""
+      }
+    ]
+  },
+  "laurel-soap": {
+    "ar": [
+      {
+        "type": "image",
+        "file": "product1.jpg",
+        "caption": "صابون حلب بزيت الزيتون وزيت الغار بعلب من الكرتون المعاد تصنيعه"
+      },
+      {
+        "type": "text",
+        "text": "en forme de rond ,"
+      },
+      {
+        "type": "image",
+        "file": "product2.jpg",
+        "caption": "Round shape soap of 100 gr."
+      },
+      {
+        "type": "text",
+        "text": "Savon de 100 g. en forme de cœur"
+      },
+      {
+        "type": "image",
+        "file": "product3.jpg",
+        "caption": "Heart shape olive oil & laurel soap of 100 gr"
+      },
+      {
+        "type": "text",
+        "text": "Savon en pain de 200 g. à base d’huile"
+      },
+      {
+        "type": "image",
+        "file": "product4.jpg",
+        "caption": "Loaf shape olive oil & laurel soap of 200 gr."
+      },
+      {
+        "type": "text",
+        "text": "Savon à base d’argile et d’huile d’olive en pain de 240 g."
+      },
+      {
+        "type": "image",
+        "file": "product5.jpg",
+        "caption": "Loaf shape olive oil & clay soap of 240 gr."
+      },
+      {
+        "type": "text",
+        "text": "Boite de 5 savons : 1 savon rond de 100 g. et 4 petits savons de 20 g."
+      },
+      {
+        "type": "text",
+        "text": "en forme de rond, de coeur, de feuille et de losange."
+      },
+      {
+        "type": "text",
+        "text": "Box containing 5 soaps: 1 round of 100 gr"
+      },
+      {
+        "type": "image",
+        "file": "product6.jpg",
+        "caption": "+ 4 small ones of 20 gr. each (round, heart, leaf and lozenge"
+      },
+      {
+        "type": "text",
+        "text": "Savon de 100 g. en forme de feuille"
+      },
+      {
+        "type": "text",
+        "text": "Leaf shape olive oil & laurel soap of 100 gr."
+      }
+    ],
+    "fr": [
+      {
+        "type": "image",
+        "file": "product1.jpg",
+        "caption": "Savons d’Alep, à l’huile d’olive et de laurier, en boites de carton recyclé"
+      },
+      {
+        "type": "text",
+        "text": "en forme de rond ,"
+      },
+      {
+        "type": "image",
+        "file": "product2.jpg",
+        "caption": "Round shape soap of 100 gr."
+      },
+      {
+        "type": "text",
+        "text": "Savon de 100 g. en forme de cœur"
+      },
+      {
+        "type": "image",
+        "file": "product3.jpg",
+        "caption": "Heart shape olive oil & laurel soap of 100 gr"
+      },
+      {
+        "type": "text",
+        "text": "Savon en pain de 200 g. à base d’huile"
+      },
+      {
+        "type": "image",
+        "file": "product4.jpg",
+        "caption": "Loaf shape olive oil & laurel soap of 200 gr."
+      },
+      {
+        "type": "text",
+        "text": "Savon à base d’argile et d’huile d’olive en pain de 240 g."
+      },
+      {
+        "type": "image",
+        "file": "product5.jpg",
+        "caption": "Loaf shape olive oil & clay soap of 240 gr."
+      },
+      {
+        "type": "text",
+        "text": "Boite de 5 savons : 1 savon rond de 100 g. et 4 petits savons de 20 g."
+      },
+      {
+        "type": "text",
+        "text": "en forme de rond, de coeur, de feuille et de losange."
+      },
+      {
+        "type": "text",
+        "text": "Box containing 5 soaps: 1 round of 100 gr"
+      },
+      {
+        "type": "image",
+        "file": "product6.jpg",
+        "caption": "+ 4 small ones of 20 gr. each (round, heart, leaf and lozenge"
+      },
+      {
+        "type": "text",
+        "text": "Savon de 100 g. en forme de feuille"
+      },
+      {
+        "type": "text",
+        "text": "Leaf shape olive oil & laurel soap of 100 gr."
+      }
+    ],
+    "en": [
+      {
+        "type": "image",
+        "file": "product1.jpg",
+        "caption": "Aleppo soap : olive oil & laurel soap placed in a recycled carton box"
+      },
+      {
+        "type": "image",
+        "file": "product2.jpg",
+        "caption": "en forme de rond , Round shape soap of 100 gr."
+      },
+      {
+        "type": "image",
+        "file": "product3.jpg",
+        "caption": "Savon de 100 g. en forme de cœur Heart shape olive oil & laurel soap of 100 gr"
+      },
+      {
+        "type": "image",
+        "file": "product4.jpg",
+        "caption": "Savon en pain de 200 g. à base d’huile Loaf shape olive oil & laurel soap of 200 gr."
+      },
+      {
+        "type": "image",
+        "file": "product5.jpg",
+        "caption": "Savon à base d’argile et d’huile d’olive en pain de 240 g. Loaf shape olive oil & clay soap of 240 gr."
+      },
+      {
+        "type": "image",
+        "file": "product6.jpg",
+        "caption": "Boite de 5 savons : 1 savon rond de 100 g. et 4 petits savons de 20 g. en forme de rond, de coeur, de feuille et de losange. Box containing 5 soaps: 1 round of 100 gr + 4 small ones of 20 gr. each (round, heart, leaf and lozenge"
+      },
+      {
+        "type": "text",
+        "text": "Savon de 100 g. en forme de feuille Leaf shape olive oil & laurel soap of 100 gr."
+      }
+    ]
+  },
+  "family-support": {
+    "ar": [
+      {
+        "type": "text",
+        "text": "القسم يستقبل وينصت إلى عائلات المعاقين عقليا , لتحديد حاجاتهم وللبحث معهم عن كيفية التقدم للوصول إلى أفضل الحلول حتى نمكن بعض المعاقين ذهنيا بعد أن تعلموا وتدربوا على شيء من الإعتماد على النفس للإنخراط في منظومة عمل محددة. كما أن القسم يساهم بدور كبير في إظهار قيمة الشخص المعاق وإحترامه في منطقة فقيرة مهملة من خلال الأنشطة التي تنسق وتحضر مع شبيبة جامعية من مختلف أحياء مدينة دمشق وبمساندة مساعدين وأشخاص الجماعة ."
+      },
+      {
+        "type": "image",
+        "file": "family4.jpg",
+        "caption": "استقبال العائلات في القسم"
+      },
+      {
+        "type": "image",
+        "file": "family2.jpg",
+        "caption": "مسح وتنشيط منطقة شعبية"
+      },
+      {
+        "type": "image",
+        "file": "family3.jpg",
+        "caption": "العمل في الحدائق العامة"
+      },
+      {
+        "type": "image",
+        "file": "family5.jpg",
+        "caption": "العمل مع الاشخاص في القسم"
+      },
+      {
+        "type": "image",
+        "file": "family6.jpg",
+        "caption": "مراكز خدمية للمتابعة الخارجية"
+      },
+      {
+        "type": "image",
+        "file": "family1.jpg",
+        "caption": "الأنشطة الخارجية والرحلات"
+      },
+      {
+        "type": "text",
+        "text": "يهدف القسم إلى تلبية الحاجات الخاصة من خلال البرامج التي توضع طبقا لكل حالة و بالتعاون الوثيق مع :"
+      },
+      {
+        "type": "text",
+        "text": "- العائلات أولياء أمور المعاقين عقليا. - المتخصصين , الأطباء , نفسانيين و معالجيين طبيعيين ......الخ. - المؤسسات والجمعيات العاملة في مجال الإعاقة العقلية. ومع كل من يعمل بروح العدل والسلام والمحبة لصالح المعاقين عقليا."
+      }
+    ],
+    "fr": [
+      {
+        "type": "text",
+        "text": "Le soutien aux familles est un lieu daccueil et découte pour les familles des personnes ayant un handicap mental. Nous les aidons à cerner leurs besoins et cherchons avec elles comment progresser dans la connaissance des dons et capacités propres de leur enfant pour quil retrouve sa place dans sa famille et dans la société. La mise en place dun programme adapté à chaque personne se fait en collaboration avec : La personne avec un handicap avec sa famille"
+      },
+      {
+        "type": "image",
+        "file": "family4.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "family2.jpg",
+        "caption": "Les professionnels, médecins, psychologues…"
+      },
+      {
+        "type": "image",
+        "file": "family3.jpg",
+        "caption": "Les associations et organisations travaillant dans ce domaine"
+      },
+      {
+        "type": "text",
+        "text": "Et avec tous ceux qui oeuvrent dans un esprit de justice, de paix et damour en faveur des personnes ayant un handicap mental."
+      },
+      {
+        "type": "image",
+        "file": "family5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "file": "family6.jpg",
+        "caption": "Suivie dans des centres sociaux."
+      },
+      {
+        "type": "image",
+        "file": "family1.jpg",
+        "caption": "Sortie dans la nature."
+      },
+      {
+        "type": "text",
+        "text": "Le soutien aux familles joue un rôle très important. Il permet de mettre en valeur les dons propres des personnes ayant un handicap mental( don pour les relations sincères, don pour lauthenticité, don pour aider à accepter les différences ...)"
+      },
+      {
+        "type": "text",
+        "text": "Un de nos nouveaux projets est dorganiser des rencontres entre des personnes avec un handicap et des étudiants et des scouts – des personnes du foyer et des ateliers dAl-Fafina participent à ces rencontres."
+      }
+    ],
+    "en": [
+      {
+        "type": "text",
+        "text": "In this section we welcome and listen to families having a handicapped child. We determine their needs and look for ways to improve and develop their abilities and their self confidence in order to give them a chance to find their place in society or possibly work within the system."
+      },
+      {
+        "type": "image",
+        "file": "family4.jpg",
+        "caption": "Welcoming the families"
+      },
+      {
+        "type": "image",
+        "file": "family2.jpg",
+        "caption": "Activity in a rural area"
+      },
+      {
+        "type": "image",
+        "file": "family3.jpg",
+        "caption": "Work in a public garden"
+      },
+      {
+        "type": "image",
+        "file": "family5.jpg",
+        "caption": "Working with the handicapped"
+      },
+      {
+        "type": "image",
+        "file": "family6.jpg",
+        "caption": "Follow up in social centers"
+      },
+      {
+        "type": "image",
+        "file": "family1.jpg",
+        "caption": "Picnic and outdoor activities"
+      },
+      {
+        "type": "text",
+        "text": "Family support also plays a big role in showing the value of handicapped persons to those who live in a very poor, neglected area of Damascus. It accomplishes this with the help and support of assistants and persons from Al-Safina, through activities organized with the participation of young scouts and University students."
+      }
+    ]
+  }
+}

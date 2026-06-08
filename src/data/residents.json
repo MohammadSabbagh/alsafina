@@ -1,0 +1,66 @@
+[
+  {
+    "name": {
+      "en": "Wafa’ Andraos",
+      "fr": "Wafa’ Andraos",
+      "ar": "وفاء اندراوس"
+    },
+    "image": "resident-1.jpg"
+  },
+  {
+    "name": {
+      "en": "Randa Achji",
+      "fr": "Randa Achji",
+      "ar": "رنده اشجي"
+    },
+    "image": "resident-2.jpg"
+  },
+  {
+    "name": {
+      "en": "Christine Abou Najem",
+      "fr": "Christine Abou Najem",
+      "ar": "كريستين ابو نجم"
+    },
+    "image": "resident-3.jpg"
+  },
+  {
+    "name": {
+      "en": "Gladys Abou Najem",
+      "fr": "Gladys Abou Najem",
+      "ar": "كلاديس ابو نجم"
+    },
+    "image": "resident-4.jpg"
+  },
+  {
+    "name": {
+      "en": "Youssef al-Assali",
+      "fr": "Youssef al-Assali",
+      "ar": "يوسف العسلي"
+    },
+    "image": "resident-5.jpg"
+  },
+  {
+    "name": {
+      "en": "Gaby Makdissi",
+      "fr": "Gaby Makdissi",
+      "ar": "غابي مقدسي"
+    },
+    "image": "resident-6.jpg"
+  },
+  {
+    "name": {
+      "en": "Samer Khanji",
+      "fr": "Samer Khanji",
+      "ar": "سامر خانجي"
+    },
+    "image": "resident-7.jpg"
+  },
+  {
+    "name": {
+      "en": "Karim Haddad",
+      "fr": "Karim Haddad",
+      "ar": "كريم حداد"
+    },
+    "image": "resident-8.jpg"
+  }
+]

@@ -1,0 +1,42 @@
+---
+// Renders an ordered list of content blocks: text paragraphs and
+// captioned images. Each image opens a CSS-only lightbox (checkbox hack,
+// so it never changes the URL hash and never jumps the scroll position).
+interface Block {
+  type: string;
+  text?: string;
+  file?: string;
+  caption?: string;
+}
+interface Props {
+  blocks: Block[];
+  idPrefix: string;
+}
+const { blocks, idPrefix } = Astro.props;
+---
+
+<div class="content-blocks">
+  {blocks.map((block, i) => {
+    if (block.type === 'image' && block.file) {
+      const lbId = `${idPrefix}-img-${i}`;
+      return (
+        <figure class="block-figure">
+          <input type="checkbox" id={lbId} class="lb-toggle" />
+          <label for={lbId} class="lb-open">
+            <img src={`/images/${block.file}`} alt={block.caption || ''} loading="lazy" decoding="async" />
+          </label>
+          {block.caption && <figcaption>{block.caption}</figcaption>}
+          <div class="lightbox">
+            <label for={lbId} class="lb-back" aria-label="Close"></label>
+            <label for={lbId} class="lb-close" aria-label="Close">×</label>
+            <img src={`/images/${block.file}`} alt={block.caption || ''} />
+          </div>
+        </figure>
+      );
+    }
+    if (block.text) {
+      return <p>{block.text}</p>;
+    }
+    return null;
+  })}
+</div>

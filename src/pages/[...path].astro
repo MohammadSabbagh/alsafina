@@ -1,0 +1,164 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Gallery from '../components/Gallery.astro';
+import ContentBlocks from '../components/ContentBlocks.astro';
+import { type Lang, useTranslations } from '../i18n/ui';
+import { localizedPath } from '../i18n/utils';
+import imageManifest from '../i18n/image-manifest.json';
+import structured from '../data/structured.json';
+import letters from '../data/letters.json';
+
+const manifestKey: Record<string, string> = {
+  community: 'the-community', foyer: 'the-foyer', 'family-support': 'family-support',
+  workshops: 'workshops', 'awakening-workshop': 'awakening-workshop',
+  'paper-recycling': 'paper-recycling', products: 'products',
+  'spiritual-life': 'spiritual-life', 'photo-album': 'photo-album', contact: 'contact-us',
+};
+
+// Pages rendered as ordered text+image blocks (inline captioned images).
+const structuredPages = new Set(['community', 'foyer', 'workshops', 'awakening-workshop', 'paper-recycling', 'laurel-soap', 'family-support']);
+// Pages that are primarily an image grid.
+const galleryPages = new Set([
+  'photo-album',
+  'products-2013', 'products-2012', 'engravings', 'paper-bags', 'paintings', 'greeting-cards',
+]);
+// Workshops links to its two sub-workshops; Products links to its sub-galleries.
+const subnavMap: Record<string, { slug: string; key: any }[]> = {
+  workshops: [
+    { slug: 'awakening-workshop', key: 'nav.awakening' },
+    { slug: 'paper-recycling', key: 'nav.recycling' },
+  ],
+};
+
+export async function getStaticPaths() {
+  const entries = await getCollection('pages');
+  return entries.map((entry) => {
+    const { lang, slug } = entry.data;
+    const url = localizedPath(lang as Lang, slug);
+    const path = url.replace(/^\/+|\/+$/g, '');
+    return { params: { path }, props: { entry } };
+  });
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { lang, title, description, slug } = entry.data;
+const t = useTranslations(lang as Lang);
+
+const key = manifestKey[slug] ?? slug;
+const allImages: string[] = (imageManifest as Record<string, string[]>)[key] ?? [];
+const isStructured = structuredPages.has(slug);
+const isGallery = galleryPages.has(slug);
+
+// Structured block data for community/foyer
+const blocks = isStructured
+  ? ((structured as any)[slug]?.[lang] ?? [])
+  : [];
+
+// Product subpages to link from the Products page
+const productSubs = [
+  { slug: 'products-2013', key: 'products-2013' },
+  { slug: 'products-2012', key: 'products-2012' },
+  { slug: 'laurel-soap', key: 'laurel-soap' },
+  { slug: 'engravings', key: 'engravings' },
+  { slug: 'paper-bags', key: 'paper-bags' },
+  { slug: 'paintings', key: 'paintings' },
+  { slug: 'greeting-cards', key: 'greeting-cards' },
+];
+const productLabels: Record<string, Record<string, string>> = {
+  'products-2013': { en: 'Products 2013', fr: 'Produits 2013', ar: 'منتجات ٢٠١٣' },
+  'products-2012': { en: 'Products 2012', fr: 'Produits 2012', ar: 'منتجات ٢٠١٢' },
+  'laurel-soap': { en: 'Laurel Soap', fr: 'Savon de Laurier', ar: 'صابون الغار' },
+  engravings: { en: 'Engravings of the XIX Century', fr: 'Gravures du XIXe siècle', ar: 'منقوشات القرن التاسع عشر' },
+  'paper-bags': { en: 'Paper, Bags, Carton & Files', fr: 'Papier, sacs, carton et dossiers', ar: 'ورق وأكياس وكرتون وملفات' },
+  paintings: { en: 'Paintings on Recycled Paper', fr: 'Tableaux sur papier recyclé', ar: 'لوحات على ورق معاد تدويره' },
+  'greeting-cards': { en: 'Cards, Lamps & Page Markers', fr: 'Cartes, lampes et marque-pages', ar: 'بطاقات ومصابيح وفواصل' },
+};
+
+const leadImage = !isStructured && !isGallery && allImages.length > 0 ? allImages[0] : null;
+const restImages = !isStructured && !isGallery ? allImages.slice(1) : allImages;
+const subnav = subnavMap[slug];
+const isProducts = slug === 'products';
+const isFoyer = slug === 'foyer';
+const isSpiritual = slug === 'spiritual-life';
+const letterList = isSpiritual
+  ? (letters as any[]).map((l) => ({ slug: l.slug, date: l.date, title: l.title[lang] || l.title.en }))
+  : [];
+const lettersHeading: Record<string, string> = {
+  en: 'Letters from Jean Vanier', fr: 'Lettres de Jean Vanier', ar: 'رسائل جان فانييه',
+};
+
+// Subpages get a "back to parent" link.
+const productSubSlugs = new Set(['products-2013', 'products-2012', 'laurel-soap', 'engravings', 'paper-bags', 'paintings', 'greeting-cards']);
+const workshopSubSlugs = new Set(['awakening-workshop', 'paper-recycling']);
+let backTo: { slug: string; label: string } | null = null;
+if (productSubSlugs.has(slug)) {
+  backTo = { slug: 'products', label: lang === 'ar' ? 'المنتجات ←' : lang === 'fr' ? '← Produits' : '← Products' };
+} else if (workshopSubSlugs.has(slug)) {
+  backTo = { slug: 'workshops', label: lang === 'ar' ? 'الورشات ←' : lang === 'fr' ? '← Les Ateliers' : '← Workshops' };
+}
+---
+
+<BaseLayout lang={lang as Lang} title={title} description={description}>
+  <section class="section">
+    <div class="container prose">
+      {backTo && <a class="back-link" href={localizedPath(lang as Lang, backTo.slug)}>{backTo.label}</a>}
+      <h2>{title}</h2>
+
+      {leadImage && (
+        <img class="lead-image" src={`/images/${leadImage}`} alt={title} loading="eager" decoding="async" />
+      )}
+
+      <Content />
+
+      {isStructured && <ContentBlocks blocks={blocks} idPrefix={slug} />}
+
+      {isFoyer && (
+        <div class="subnav">
+          <a href={localizedPath(lang as Lang, 'residents')}>{t('nav.residents')}</a>
+        </div>
+      )}
+
+      {isSpiritual && letterList.length > 0 && (
+        <div style="margin-top:2.5rem">
+          <h3 style="text-align:center;margin-bottom:1.2rem">{lettersHeading[lang]}</h3>
+          <div class="post-grid">
+            {letterList.map((l) => (
+              <a class="post-card" href={localizedPath(lang as Lang, `spiritual-life/${l.slug}`)}>
+                <div class="pc-body">
+                  <div class="pc-date">{l.date}</div>
+                  <h3>{l.title}</h3>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {subnav && (
+        <div class="subnav">
+          {subnav.map((s) => (
+            <a href={localizedPath(lang as Lang, s.slug)}>{t(s.key)}</a>
+          ))}
+        </div>
+      )}
+
+      {isProducts && (
+        <div class="subnav">
+          {productSubs.map((s) => (
+            <a href={localizedPath(lang as Lang, s.slug)}>{productLabels[s.slug][lang]}</a>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  {(isGallery || (!isStructured && restImages.length > 0)) && (
+    <section class="section">
+      <div class="container">
+        <Gallery images={restImages} alt={title} idPrefix={slug} />
+      </div>
+    </section>
+  )}
+</BaseLayout>

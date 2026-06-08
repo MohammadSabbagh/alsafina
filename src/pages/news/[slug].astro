@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogPost from '../../components/BlogPost.astro';
+import news from '../../data/news.json';
+export async function getStaticPaths() {
+  return (news as any[]).map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+const title = post.title.ar || post.title.en;
+---
+<BaseLayout lang="ar" title={title}>
+  <BlogPost lang="ar" post={post} />
+</BaseLayout>

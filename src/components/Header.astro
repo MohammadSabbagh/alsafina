@@ -1,0 +1,52 @@
+---
+import { type Lang, useTranslations, navItems, languages } from '../i18n/ui';
+import { localizedPath, pathToSlug } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+  pathname: string;
+}
+const { lang, pathname } = Astro.props;
+const t = useTranslations(lang);
+const currentSlug = pathToSlug(pathname);
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href={localizedPath(lang)}>
+      <img src="/images/logo-horizontal.jpg" alt={`${t('site.name')} ${t('site.tagline')}`} width="120" height="64" />
+    </a>
+
+    <!-- CSS-only mobile toggle -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label">☰ {t('a11y.menu')}</label>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        {navItems.map((item) => {
+          const href = localizedPath(lang, item.slug);
+          const isCurrent = currentSlug === item.slug;
+          return (
+            <li>
+              <a href={href} aria-current={isCurrent ? 'page' : undefined}>
+                {t(item.key)}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+
+    <div class="lang-switch" aria-label="Language">
+      {(Object.keys(languages) as Lang[]).map((l) => (
+        <a
+          href={localizedPath(l, currentSlug)}
+          aria-current={l === lang ? 'true' : undefined}
+          hreflang={l}
+        >
+          {languages[l]}
+        </a>
+      ))}
+    </div>
+  </div>
+</header>

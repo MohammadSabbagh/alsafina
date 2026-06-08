@@ -1,0 +1,48 @@
+---
+import { type Lang, useTranslations } from '../i18n/ui';
+import { localizedPath } from '../i18n/utils';
+import imageManifest from '../i18n/image-manifest.json';
+
+interface Props {
+  lang: Lang;
+  intro: string;
+}
+const { lang, intro } = Astro.props;
+const t = useTranslations(lang);
+
+// Each card: section, its manifest key for the lead image, and slug.
+const cards: { key: any; slug: string; imgKey: string }[] = [
+  { key: 'nav.community', slug: 'community', imgKey: 'the-community' },
+  { key: 'nav.foyer', slug: 'foyer', imgKey: 'the-foyer' },
+  { key: 'nav.workshops', slug: 'workshops', imgKey: 'workshops' },
+  { key: 'nav.family', slug: 'family-support', imgKey: 'family-support' },
+  { key: 'nav.spiritual', slug: 'spiritual-life', imgKey: 'spiritual-life' },
+  { key: 'nav.products', slug: 'products', imgKey: 'products' },
+];
+const manifest = imageManifest as Record<string, string[]>;
+const cardImg = (k: string) => (manifest[k] && manifest[k][0]) || null;
+const more = lang === 'ar' ? 'اقرأ المزيد ←' : lang === 'fr' ? 'En savoir plus →' : 'Read more →';
+---
+
+<section class="hero">
+  <h1>{t('site.name')}</h1>
+  <p class="tagline">{t('site.tagline')}</p>
+  <p style="max-width:60ch;margin-inline:auto;color:var(--ink-soft)">{intro}</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cards">
+      {cards.map((c) => {
+        const img = cardImg(c.imgKey);
+        return (
+          <article class="card reveal">
+            {img && <img class="card-img" src={`/images/${img}`} alt={t(c.key)} loading="lazy" decoding="async" />}
+            <h4>{t(c.key)}</h4>
+            <a class="card-link" href={localizedPath(lang, c.slug)}>{more}</a>
+          </article>
+        );
+      })}
+    </div>
+  </div>
+</section>

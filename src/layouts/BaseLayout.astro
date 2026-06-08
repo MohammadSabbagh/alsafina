@@ -1,0 +1,70 @@
+---
+import { type Lang, dir, useTranslations } from '../i18n/ui';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+}
+const { lang, title, description = '' } = Astro.props;
+const t = useTranslations(lang);
+const pathname = Astro.url.pathname;
+const direction = dir[lang];
+
+// Absolute URLs required by OG — Astro.site comes from astro.config.mjs `site`
+const siteUrl   = Astro.site ?? new URL('https://alsafina-larche.org');
+const canonical = new URL(pathname, siteUrl).href;
+const ogImage   = new URL('/images/logo-horizontal.jpg', siteUrl).href;
+const ogTitle   = `${title} — ${t('site.name')}`;
+const ogDesc    = description || t('site.tagline');
+
+const fontHref =
+  'https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Mulish:wght@400;600;700&display=swap';
+---
+
+<!doctype html>
+<html lang={lang} dir={direction}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{ogTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn…) -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content={canonical} />
+    <meta property="og:title"       content={ogTitle} />
+    <meta property="og:description" content={ogDesc} />
+    <meta property="og:image"       content={ogImage} />
+    <meta property="og:image:width"  content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale"      content={lang === 'ar' ? 'ar_SY' : lang === 'fr' ? 'fr_FR' : 'en_US'} />
+    <meta property="og:site_name"   content={t('site.name')} />
+
+    <!-- Twitter Card (also used by some other platforms) -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content={ogTitle} />
+    <meta name="twitter:description" content={ogDesc} />
+    <meta name="twitter:image"       content={ogImage} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#3351b5" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href={fontHref} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t('a11y.skip')}</a>
+    <Header lang={lang} pathname={pathname} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

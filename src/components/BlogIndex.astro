@@ -1,0 +1,68 @@
+---
+import { type Lang } from '../i18n/ui';
+import { localizedPath } from '../i18n/utils';
+import news from '../data/news.json';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+
+const intro: Record<Lang, string> = {
+  en: 'News and moments from the life of our community over the years.',
+  fr: 'Actualités et moments de la vie de notre communauté au fil des années.',
+  ar: 'أخبار ولحظات من حياة جماعتنا عبر السنين.',
+};
+const readMore: Record<Lang, string> = { en: 'Read more →', fr: 'Lire la suite →', ar: 'اقرأ المزيد ←' };
+
+// Build a lightweight list: first image (if any) + first text paragraph as excerpt.
+function firstImage(post: any): string | null {
+  for (const l of ['en', 'fr', 'ar']) {
+    const b = (post.body[l] || []).find((x: any) => x.type === 'image');
+    if (b) return b.file;
+  }
+  return null;
+}
+function excerpt(post: any, lang: Lang): string {
+  const blocks = post.body[lang] || post.body.en || [];
+  const txt = blocks.find((x: any) => x.type === 'text' && x.text && x.text.length > 20);
+  const s = txt ? txt.text : '';
+  return s.length > 130 ? s.slice(0, 130).trimEnd() + '…' : s;
+}
+const posts = (news as any[]).map((p) => ({
+  slug: p.slug,
+  date: p.date,
+  title: p.title[lang] || p.title.en,
+  image: firstImage(p),
+  excerpt: excerpt(p, lang),
+}));
+---
+
+<section class="section">
+  <div class="container prose">
+    <h2>{intro[lang] && ''}{lang === 'ar' ? 'الأخبار' : lang === 'fr' ? 'Actualités' : 'News'}</h2>
+    <p style="text-align:center;max-width:60ch;margin-inline:auto">{intro[lang]}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="post-grid">
+      {posts.map((p) => (
+        <a class="post-card" href={localizedPath(lang, `news/${p.slug}`)}>
+          {p.image ? (
+            <img class="thumb" src={`/images/${p.image}`} alt={p.title} loading="lazy" decoding="async" />
+          ) : (
+            <div class="thumb-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="1.5"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            </div>
+          )}
+          <div class="pc-body">
+            <div class="pc-date">{p.date}</div>
+            <h3>{p.title}</h3>
+            {p.excerpt && <p class="pc-excerpt">{p.excerpt}</p>}
+            <span class="pc-link">{readMore[lang]}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
